@@ -1,0 +1,124 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage[margin=0.45in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Colors
+\definecolor{darkblue}{RGB}{0,51,102}
+\definecolor{gray}{RGB}{100,100,100}
+
+% Hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    urlcolor=darkblue,
+    pdfborder={0 0 0}
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\color{darkblue}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+% Lists
+\setlist[itemize]{leftmargin=*,nosep,topsep=0pt,partopsep=0pt,itemsep=0pt,parsep=0pt}
+
+% Paragraph spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\begin{document}
+
+% ===== HEADER =====
+\begin{center}
+    {\LARGE \textbf{LIVIO ARDOIN}}\\[2pt]
+    {\small Toulon, Cannes, Nice, France \textbar{} \href{mailto:loshido@pm.me}{loshido@pm.me} \textbar{} +33 6 22 65 17 01}\\[1pt]
+    {\small \href{https://www.linkedin.com/in/livio-ardoin/}{linkedin.com/in/livio-ardoin} \textbar{} \href{https://github.com/Loshido}{github.com/Loshido} \textbar{} \href{https://loshido.me}{loshido.me}}
+\end{center}
+
+\vspace{1pt}
+\hrule
+\vspace{3pt}
+
+% ===== PROFILE =====
+\section*{PROFILE}
+Computer Science engineering student at ISEN M\'{e}diterran\'{e}e seeking a 2-week / 2-week work-study position (alternance) from September 2027 to August 2029, as well as internships. Full-stack developer with hands-on experience building geospatial data platforms, real-time 3D simulations, containerized infrastructure, and self-hosted Kubernetes clusters. Strong foundation in system architecture, DevOps, security hardening, and AI-assisted development workflows.
+
+% ===== TECHNICAL SKILLS =====
+\section*{TECHNICAL SKILLS}
+\textbf{Languages:} Rust, TypeScript, C/C++, Java, SQL\\
+% \textbf{Frontend:} SolidJS, React, Qwik, Vite, GPUI, WGPU, Three.js (WebGPU)\\
+\textbf{Frontend:} SolidJS, React, Qwik, Vite, GPUI, WGPU, Three.js\\
+\textbf{Backend \& Data:} Axum, Node.js/Bun, PostgreSQL, SQLite, REST APIs, WebSockets\\
+\textbf{DevOps \& Infrastructure:} Docker, Kubernetes, Linux, Git, CI/CD, Monitoring, Security Hardening\\
+% \textbf{AI \& Agents:} Agentic AI orchestration, Codex, Claude Code, Mistral (LLM tooling, prompt engineering, agent workflows)\\
+\textbf{Design \& Tools:} Figma, Blender
+
+% ===== EXPERIENCE =====
+\section*{PROFESSIONAL EXPERIENCE}
+
+\textbf{Full-Stack Developer Intern} \hfill \textit{June 2024 -- August 2024}\\
+\textit{SafeMap} \hfill Cannes, France
+\begin{itemize}
+    \item Designed and developed a platform to manage geospatial data and deliver real-time geographic information to end users
+    % \item Designed and developed an end-to-end platform to manage geospatial data and deliver real-time geographic information to end users
+    \item Contributed across the full lifecycle: frontend \& backend, system architecture, database design, networking
+    \item Containerized services with Docker, implemented DevOps practices, and applied system hardening
+\end{itemize}
+
+\textbf{Server Team Lead} \hfill \textit{September 2025 -- September 2026}\\
+\textit{ISEN Engineering} \hfill Toulon, France
+\begin{itemize}
+    \item Renovated legacy systems into durable, maintainable infrastructure using Docker and security hardening
+    \item Wrote documentation (setup guides, procedures) to eliminate tribal knowledge and trained the team on new workflows
+\end{itemize}
+
+\textbf{Co-Head of Events} \hfill \textit{September 2026 -- Present}\\
+\textit{ISEN Engineering} \hfill Toulon, France
+\begin{itemize}
+    \item Organize large-scale student events: La Nuit du Code (250-person hackathon) and All Game Long (cross-campus esports night)
+    \item Manage partnerships and community engagement; created Neon-Dawn, a week-long satellite-control hackathon format
+\end{itemize}
+
+% ===== PROJECTS =====
+\section*{PROJECTS}
+
+\textbf{Neon Dawn -- Space Hackathon} \hfill \textit{Lead Developer}\\
+\textit{Three.js (WebGPU), SolidJS, Rust, WebSockets, SSE}
+\begin{itemize}
+    \item Designed and built a real-time 3D space simulation where players command a satellite fleet orbiting Earth, earning points through orbital maneuvering challenges
+    \item Developed the client with Three.js (WebGPU) and SolidJS, streaming an interactive Earth-satellite scene live to participants
+    \item Built the Rust backend handling real-time fleet commands and game-state synchronization between simulation server and players
+\end{itemize}
+
+% TODO: Add more personal projects here
+
+% ===== EDUCATION =====
+\section*{EDUCATION}
+
+\textbf{ISEN M\'{e}diterran\'{e}e, Toulon} \hfill \textit{September 2024 -- July 2029 (expected)}\\
+Engineering Degree in Computer Science
+
+\textbf{Hanyang University, Seoul, South Korea} \hfill \textit{February 2026 -- June 2026}\\
+Exchange Semester
+
+\textbf{Lyc\'{e}e Stanislas, Cannes} \hfill \textit{2018 -- 2024}\\
+High School Diploma (Baccalaur\'{e}at), Mention Bien
+
+% ===== LANGUAGES =====
+\section*{LANGUAGES}
+\textbf{French:} Native \textbar{} \textbf{English:} Full professional proficiency \textbar{} \textbf{German:} Basic+ \textbar{} \textbf{Chinese:} Basic \textbar{} \textbf{Japanese:} Basic
+
+% ===== INTERESTS =====
+\section*{INTERESTS}
+Self-hosting (personal Kubernetes cluster with monitoring and analytics), Figma, Blender, geospatial technologies
+
+\end{document}

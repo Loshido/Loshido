@@ -1,0 +1,121 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=0.45in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+% Colors
+\definecolor{darkblue}{RGB}{0,51,102}
+\definecolor{gray}{RGB}{100,100,100}
+
+% Hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    urlcolor=darkblue,
+    pdfborder={0 0 0}
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\color{darkblue}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+% Lists
+\setlist[itemize]{leftmargin=*,nosep,topsep=0pt,partopsep=0pt,itemsep=0pt,parsep=0pt}
+
+% Paragraph spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\begin{document}
+
+% ===== HEADER =====
+\begin{center}
+    {\LARGE \textbf{LIVIO ARDOIN}}\\[2pt]
+    {\small Toulon, Cannes, Nice, France \textbar{} \href{mailto:loshido@pm.me}{loshido@pm.me} \textbar{} +33 6 22 65 17 01}\\[1pt]
+    {\small \href{https://www.linkedin.com/in/livio-ardoin/}{linkedin.com/in/livio-ardoin} \textbar{} \href{https://github.com/Loshido}{github.com/Loshido} \textbar{} \href{https://loshido.me}{loshido.me}}
+\end{center}
+
+\vspace{1pt}
+\hrule
+\vspace{3pt}
+
+% ===== PROFIL =====
+\section*{PROFIL}
+\'{E}tudiant in\'{e}nieur \`{a} l'ISEN M\'{e}diterran\'{e}e, \`{a} la recherche d'une alternance (rythme 2 semaines / 2 semaines, septembre 2027 -- ao\^{u}t 2029) et de stages. D\'{e}veloppeur full-stack : plateformes de donn\'{e}es g\'{e}ospatiales, simulations 3D temps r\'{e}el, infrastructure conteneuris\'{e}e et clusters Kubernetes auto-h\'{e}berg\'{e}s. Solides comp\'{e}tences en architecture syst\`{e}me, DevOps, s\'{e}curit\'{e} et d\'{e}veloppement assist\'{e} par IA.
+
+% ===== COMP\'{E}TENCES TECHNIQUES =====
+\section*{COMP\'{E}TENCES TECHNIQUES}
+\textbf{Langages :} Rust, TypeScript, C/C++, Java, SQL\\
+\textbf{Frontend :} SolidJS, React, Qwik, Vite, GPUI, WGPU, Three.js (WebGPU)\\
+\textbf{Backend \& Donn\'{e}es :} Axum, Node.js/Bun, PostgreSQL, SQLite, API REST, WebSockets\\
+\textbf{DevOps \& Infrastructure :} Docker, Kubernetes, Linux, Git, CI/CD, Monitoring, Durcissement de s\'{e}curit\'{e}\\
+% \textbf{IA \& Agents :} Orchestration d'IA agentique, Codex, Claude Code, Mistral (outillage LLM, prompt engineering, workflows d'agents)\\
+\textbf{Design \& Outils :} Figma, Blender
+
+% ===== EXP\'{E}RIENCE PROFESSIONNELLE =====
+\section*{EXP\'{E}RIENCE PROFESSIONNELLE}
+
+\textbf{Stagiaire D\'{e}veloppeur Full-Stack} \hfill \textit{juin 2024 -- ao\^{u}t 2024}\\
+\textit{SafeMap} \hfill Cannes, France
+\begin{itemize}
+    % \item Conception d'une plateforme de bout en bout pour g\'{e}rer les donn\'{e}es g\'{e}ospatiales et diffuser des infos g\'{e}ographiques en temps r\'{e}el
+    \item Conception d'une plateforme pour g\'{e}rer les donn\'{e}es g\'{e}ospatiales et diffuser des infos g\'{e}ographiques en temps r\'{e}el
+    \item Contribution sur tout le cycle de vie : frontend \& backend, architecture syst\`{e}me, base de donn\'{e}es, r\'{e}seau
+    \item Services conteneuris\'{e}s (Docker), pratiques DevOps et durcissement syst\`{e}me
+\end{itemize}
+
+\textbf{Responsable \'{E}quipe Serveurs} \hfill \textit{septembre 2025 -- septembre 2026}\\
+\textit{ISEN Engineering} \hfill Toulon, France
+\begin{itemize}
+    \item R\'{e}novation des syst\`{e}mes legacy en infrastructure durable et maintenable (Docker, durcissement s\'{e}curit\'{e})
+    \item Documentation (guides, proc\'{e}dures) pour supprimer la connaissance tribale et formation de l'\'{e}quipe
+\end{itemize}
+
+\textbf{Responsable \'{E}v\'{e}nements} \hfill \textit{septembre 2026 -- aujourd'hui}\\
+\textit{ISEN Engineering} \hfill Toulon, France
+\begin{itemize}
+    \item Organisation d'\'{e}v\'{e}nements de grande ampleur : La Nuit du Code (hackathon 250 personnes) et All Game Long (esport inter-campus)
+    \item Partenariats et communaut\'{e} ; cr\'{e}ation de Neon-Dawn, hackathon d'une semaine sur le contr\^{o}le de satellites
+\end{itemize}
+
+% ===== PROJETS =====
+\section*{PROJETS}
+
+\textbf{Neon Dawn --- Hackathon Spatial} \hfill \textit{D\'{e}veloppeur Lead}\\
+\textit{Three.js (WebGPU), SolidJS, Rust, WebSockets}
+\begin{itemize}
+    \item Simulation spatiale 3D temps r\'{e}el o\`{u} les joueurs commandent une flotte de satellites en orbite, avec des d\'{e}fis de man\oe{}uvres orbitales
+    \item Client en Three.js (WebGPU) et SolidJS, sc\`{e}ne interactive Terre-satellites diffus\'{e}e en direct aux participants
+    \item Backend Rust : commandes de flotte en temps r\'{e}el et synchronisation de l'\'{e}tat du jeu entre serveur et joueurs
+\end{itemize}
+
+% ===== FORMATION =====
+\section*{FORMATION}
+
+\textbf{ISEN M\'{e}diterran\'{e}e, Toulon} \hfill \textit{septembre 2024 -- juillet 2029 (pr\'{e}vu)}\\
+Dipl\^{o}me d'ing\'{e}nieur en informatique
+
+\textbf{Hanyang University, S\'{e}oul, Cor\'{e}e du Sud} \hfill \textit{f\'{e}vrier 2026 -- juin 2026}\\
+Semestre d'\'{e}change
+
+\textbf{Lyc\'{e}e Stanislas, Cannes} \hfill \textit{2018 -- 2024}\\
+Baccalaur\'{e}at, Mention Bien
+
+% ===== LANGUES =====
+\section*{LANGUES}
+\textbf{Fran\c{c}ais :} Natif \textbar{} \textbf{Anglais :} Ma\^{i}trise professionnelle compl\`{e}te \textbar{} \textbf{Allemand :} Bonnes bases \textbar{} \textbf{Chinois :} Bases \textbar{} \textbf{Japonais :} Bases
+
+% ===== CENTRES D'INT\'{E}R\^{E}T =====
+\section*{CENTRES D'INT\'{E}R\^{E}T}
+Auto-h\'{e}bergement (cluster Kubernetes personnel, monitoring, analytics), Figma, Blender, technologies g\'{e}ospatiales
+
+\end{document}
